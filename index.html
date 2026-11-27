@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Auto Mecânica Jairo Car | Oficina mecânica na Divinéia, São Luís - MA</title>
+<meta name="description" content="Oficina mecânica na Av. Progresso, Divinéia, São Luís - MA. Motor, correia dentada, freios, câmbio e direção. Atendimento de segunda a sexta, das 8h às 18h.">
+<meta name="theme-color" content="#141414">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Auto Mecânica Jairo Car | Divinéia, São Luís - MA">
+<meta property="og:description" content="Mecânica séria, do motor ao freio. Chame no WhatsApp e agende.">
+<meta property="og:image" content="assets/img/galpao.jpg">
+<meta property="og:locale" content="pt_BR">
+<link rel="preload" href="assets/fonts/oswald-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="loading">
+
+<!-- PRELOADER: logo desenhando o contorno -->
+<div class="loader" id="loader" aria-hidden="true">
+  <svg class="ld-logo" viewBox="0 0 120 120" width="120" height="120">
+    <path class="ld-gear" d="M60 8l8 4 3 11 9 4 10-6 8 8-6 10 4 9 11 3 4 8-4 8-11 3-4 9 6 10-8 8-10-6-9 4-3 11-8 4-8-4-3-11-9-4-10 6-8-8 6-10-4-9-11-3-4-8 4-8 11-3 4-9-6-10 8-8 10 6 9-4 3-11z"/>
+    <text class="ld-jc" x="60" y="72" text-anchor="middle">JC</text>
+  </svg>
+  <p class="ld-name">JAIRO CAR</p>
+</div>
+
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="cross" id="cross" aria-hidden="true"><span class="cx"></span><span class="cy"></span></div>
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a href="#inicio" class="logo" aria-label="Auto Mecânica Jairo Car, voltar ao início">
+      <span class="logo-mark"><i class="fs">&#xf013;</i><b>JC</b></span>
+      <span class="logo-txt"><small>AUTO MECÂNICA</small><b>JAIRO CAR</b></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Menu principal">
+      <a href="#servicos">Serviços</a>
+      <a href="#oficina">A oficina</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="btn btn-red btn-sm magnetic header-cta" href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20quero%20agendar%20um%20servi%C3%A7o." target="_blank" rel="noopener"><i class="fb">&#xf232;</i><span>WhatsApp</span></a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO DIVIDIDO 50/50 -->
+<section class="hero" id="inicio">
+  <canvas id="sparks" aria-hidden="true"></canvas>
+  <div class="hero-bg" aria-hidden="true">
+    <div class="hb-rows">
+      <div class="hb-row hb-l"><div class="hb-track"><img src="assets/img/correia-dentada.jpg" alt=""><img src="assets/img/galpao-fundo.jpg" alt=""><img src="assets/img/disco-freio.jpg" alt=""><img src="assets/img/cabecote-comando.jpg" alt=""><img src="assets/img/hilux-elevador.jpg" alt=""><img src="assets/img/cambio-embreagem.jpg" alt=""><img src="assets/img/elevador-uno.jpg" alt=""><img src="assets/img/motor-comando.jpg" alt=""><img src="assets/img/s10-prata.jpg" alt=""><img src="assets/img/junta-cabecote.jpg" alt=""><img src="assets/img/galpao.jpg" alt=""></div></div>
+      <div class="hb-row hb-r"><div class="hb-track"><img src="assets/img/carter-aluminio.jpg" alt=""><img src="assets/img/jairo-oficina.jpg" alt=""><img src="assets/img/tampa-correia.jpg" alt=""><img src="assets/img/cambio-automatico.jpg" alt=""><img src="assets/img/comando-duplo.jpg" alt=""><img src="assets/img/diagnostico-camera.jpg" alt=""><img src="assets/img/motor-limpo.jpg" alt=""><img src="assets/img/correia-2.jpg" alt=""><img src="assets/img/cambio-automatico-2.jpg" alt=""><img src="assets/img/cabecote-motor.jpg" alt=""><img src="assets/img/caixa-direcao.jpg" alt=""></div></div>
+    </div>
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="wrap hero-inner">
+      <div class="hero-tags">
+        <span class="tag"><i class="fs">&#xf3c5;</i> Divinéia · São Luís</span>
+        <span class="tag tag-status" id="openStatus"><span class="dot"></span><span>Verificando…</span></span>
+      </div>
+      <h1 class="h-hero"><span class="scr" data-text="MECÂNICA SÉRIA,">MECÂNICA SÉRIA,</span><span class="scr red" data-text="DO MOTOR AO FREIO.">DO MOTOR AO FREIO.</span></h1>
+      <p class="hero-lead">Motor, correia dentada, freios, câmbio e direção, com serviço explicado e feito por quem entende. Na Av. Progresso, de segunda a sexta.</p>
+      <div class="hero-actions">
+        <a class="btn btn-red magnetic" href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20do%20meu%20carro." target="_blank" rel="noopener"><i class="fb">&#xf232;</i> Agendar pelo WhatsApp</a>
+        <a class="btn btn-line magnetic" href="#servicos">Ver serviços <i class="fs">&#xf061;</i></a>
+      </div>
+      <a class="hero-rating" href="https://www.google.com/maps/search/?api=1&query=Auto+Mecanica+Jairo+Car+Sao+Luis&query_place_id=ChIJEWWCNTqS9gcRhT__n1K8g6M" target="_blank" rel="noopener">
+        <span class="hr-num">4,2</span>
+        <span class="hr-txt"><span class="stars">★★★★<span class="star-part">★</span></span><small>25 avaliações no Google</small></span>
+      </a>
+  </div>
+</section>
+
+<!-- FAIXA DE NÚMEROS -->
+<section class="stats" aria-label="Números da oficina">
+  <div class="wrap stats-grid">
+    <div class="stat reveal"><b><span class="count" data-to="4.2" data-dec="1">0</span></b><span>nota no Google</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="25">0</span></b><span>avaliações de clientes</span></div>
+    <div class="stat reveal"><b><span class="count" data-to="20">0</span></b><span>avaliações 5 estrelas</span></div>
+    <div class="stat reveal"><b>8h–18h</b><span>de segunda a sexta</span></div>
+  </div>
+</section>
+
+<!-- SERVIÇOS: LISTA COM FOTO SEGUINDO O MOUSE -->
+<section class="section" id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">01 / Serviços</span>
+      <h2 class="h2">O que a gente resolve</h2>
+    </div>
+    <ul class="svc-list" id="svcList">
+      <li class="svc reveal" data-img="assets/img/cabecote-comando.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20motor%20e%20cabe%C3%A7ote." target="_blank" rel="noopener">
+          <span class="svc-n">01</span><span class="svc-t">Motor e cabeçote</span><span class="svc-d">Revisão, retífica e montagem com cuidado peça por peça.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/cabecote-comando.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/correia-dentada.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20correia%20dentada." target="_blank" rel="noopener">
+          <span class="svc-n">02</span><span class="svc-t">Correia dentada</span><span class="svc-d">Troca no prazo certo, com tensor e ponto conferidos.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/correia-dentada.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/disco-freio.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20freios." target="_blank" rel="noopener">
+          <span class="svc-n">03</span><span class="svc-t">Freios</span><span class="svc-d">Discos, pastilhas e revisão do sistema para frear com segurança.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/disco-freio.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/cambio-embreagem.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20c%C3%A2mbio%20e%20embreagem." target="_blank" rel="noopener">
+          <span class="svc-n">04</span><span class="svc-t">Câmbio e embreagem</span><span class="svc-d">Embreagem pesada, patinando ou com barulho: a gente abre e resolve.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/cambio-embreagem.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/cambio-automatico.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20c%C3%A2mbio%20autom%C3%A1tico." target="_blank" rel="noopener">
+          <span class="svc-n">05</span><span class="svc-t">Câmbio automático</span><span class="svc-d">Manutenção do corpo de válvulas, filtro e óleo da transmissão.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/cambio-automatico.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/caixa-direcao.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20or%C3%A7amento%20de%20dire%C3%A7%C3%A3o%20e%20suspens%C3%A3o." target="_blank" rel="noopener">
+          <span class="svc-n">06</span><span class="svc-t">Direção e suspensão</span><span class="svc-d">Caixa de direção, folgas e barulhos na suspensão.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/caixa-direcao.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+      <li class="svc reveal" data-img="assets/img/diagnostico-camera.jpg">
+        <a href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Quero%20fazer%20um%20diagn%C3%B3stico%20no%20meu%20carro." target="_blank" rel="noopener">
+          <span class="svc-n">07</span><span class="svc-t">Diagnóstico</span><span class="svc-d">Inspeção com câmera para achar o defeito antes de abrir o motor.</span><span class="svc-a"><i class="fs">&#xf061;</i></span>
+          <img class="svc-thumb" src="assets/img/diagnostico-camera.jpg" alt="" loading="lazy">
+        </a>
+      </li>
+    </ul>
+  </div>
+  <div class="svc-float" id="svcFloat" aria-hidden="true"><img id="svcFloatImg" alt=""></div>
+</section>
+
+<!-- A OFICINA -->
+<section class="section section-dark" id="oficina">
+  <div class="wrap about">
+    <figure class="about-photo reveal">
+      <img src="assets/img/jairo-oficina.jpg" alt="Jairo no galpão da oficina" class="parallax" data-speed="0.05" loading="lazy">
+      <figcaption>Av. Progresso · Divinéia</figcaption>
+    </figure>
+    <div class="about-text reveal">
+      <span class="eyebrow">02 / A oficina</span>
+      <h2 class="h2">Quem cuida do seu carro é quem responde por ele</h2>
+      <p>A Jairo Car é uma oficina de bairro com estrutura de centro automotivo: galpão amplo, elevadores e equipamento para diagnóstico. O atendimento é direto com quem coloca a mão no carro.</p>
+      <blockquote class="about-quote">“Sr Jairo cuida do meu carro há 5 anos, só tenho a agradecer pela parceria! Excelente profissional, objetivo, dedicado!”<cite>Edinete Rodrigues, no Google</cite></blockquote>
+      <ul class="about-list">
+        <li><i class="fs">&#xf058;</i> Serviço explicado antes de começar</li>
+        <li><i class="fs">&#xf058;</i> Galpão com elevadores para vários carros</li>
+        <li><i class="fs">&#xf058;</i> Atendimento pelo WhatsApp (98) 98211-6978</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA: LINHA VERTICAL -->
+<section class="section" id="processo">
+  <div class="wrap process">
+    <div class="sec-head reveal">
+      <span class="eyebrow">03 / Como funciona</span>
+      <h2 class="h2">Do primeiro contato à entrega</h2>
+      <p class="sec-sub">Sem surpresa no meio do caminho. Você sabe o que vai ser feito e por quê.</p>
+    </div>
+    <ol class="timeline" id="timeline">
+      <li class="tl-line" aria-hidden="true"><span id="tlFill"></span></li>
+      <li class="tl-step reveal"><span class="tl-dot">1</span><div><h3>Chame no WhatsApp</h3><p>Conte o que o carro está fazendo: barulho, luz no painel, falha. Mande um vídeo se puder.</p></div></li>
+      <li class="tl-step reveal"><span class="tl-dot">2</span><div><h3>Traga o carro para avaliar</h3><p>A gente olha de perto, testa e encontra a causa do problema.</p></div></li>
+      <li class="tl-step reveal"><span class="tl-dot">3</span><div><h3>Orçamento explicado</h3><p>Você recebe o que precisa trocar, o que pode esperar e quanto vai custar.</p></div></li>
+      <li class="tl-step reveal"><span class="tl-dot">4</span><div><h3>Serviço feito e entregue</h3><p>Carro testado antes de sair, pronto para rodar.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<!-- GALERIA: SCROLL HORIZONTAL FIXADO -->
+<section class="gallery" id="galeria">
+  <div class="g-sticky">
+    <div class="wrap g-head">
+      <span class="eyebrow">04 / Galeria</span>
+      <h2 class="h2">Dia a dia na oficina</h2>
+    </div>
+    <div class="g-track" id="gTrack">
+      <figure class="g-item g-wide"><img src="assets/img/galpao.jpg" alt="Galpão da oficina com elevadores" loading="lazy"><figcaption>Galpão</figcaption></figure>
+      <figure class="g-item"><img src="assets/img/motor-comando.jpg" alt="Motor aberto com comando de válvulas" loading="lazy"><figcaption>Motor</figcaption></figure>
+      <figure class="g-item g-wide"><img src="assets/img/hilux-elevador.jpg" alt="Toyota no elevador" loading="lazy"><figcaption>No elevador</figcaption></figure>
+      <figure class="g-item"><img src="assets/img/junta-cabecote.jpg" alt="Junta do cabeçote" loading="lazy"><figcaption>Junta do cabeçote</figcaption></figure>
+      <figure class="g-item g-wide"><img src="assets/img/s10-prata.jpg" alt="Chevrolet S10 prata na oficina" loading="lazy"><figcaption>S10</figcaption></figure>
+      <figure class="g-item"><img src="assets/img/tampa-correia.jpg" alt="Tampa da correia montada" loading="lazy"><figcaption>Correia</figcaption></figure>
+      <figure class="g-item g-wide"><img src="assets/img/motor-limpo.jpg" alt="Cofre do motor revisado" loading="lazy"><figcaption>Revisão</figcaption></figure>
+      <figure class="g-item"><img src="assets/img/carter-aluminio.jpg" alt="Cárter de alumínio" loading="lazy"><figcaption>Cárter</figcaption></figure>
+      <figure class="g-item g-wide"><img src="assets/img/comando-duplo.jpg" alt="Comando de válvulas duplo" loading="lazy"><figcaption>Comando</figcaption></figure>
+      <figure class="g-item"><img src="assets/img/elevador-uno.jpg" alt="Carro no elevador da oficina" loading="lazy"><figcaption>Elevadores</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES: MASONRY -->
+<section class="section" id="avaliacoes">
+  <div class="wrap">
+    <div class="sec-head sec-head-row reveal">
+      <div>
+        <span class="eyebrow">05 / Avaliações</span>
+        <h2 class="h2">Quem já confiou o carro</h2>
+      </div>
+      <a class="g-badge" href="https://www.google.com/maps/search/?api=1&query=Auto+Mecanica+Jairo+Car+Sao+Luis&query_place_id=ChIJEWWCNTqS9gcRhT__n1K8g6M" target="_blank" rel="noopener"><i class="fb">&#xf1a0;</i><span><b>4,2</b> · 25 avaliações</span><i class="fs">&#xf061;</i></a>
+    </div>
+    <div class="reviews">
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>Super recomendo , Sr Jairo cuida do meu carro há 5 anos, só tenho a agradecer pela parceria! Excelente profissional, objetivo, dedicado! Muito obrigada!</p><footer><b>Edinete Rodrigues</b><span>um ano atrás</span></footer></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>Oficina top demais com profissionais de alta qualidade confiável, recomendo</p><footer><b>Renildo Pereira</b><span>4 semanas atrás</span></footer></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>Pessoal bem responsável, cuidadoso e o mais importante, competente e Honesto....</p><footer><b>Gilvan Alves Alves</b><span>um ano atrás</span></footer></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>Excelente mecânico, sempre resolve meu problema e me socorre quando preciso. Super recomendo.</p><footer><b>Amanda</b><span>11 meses atrás</span></footer></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>O Jairo é objetivo, dedicado e sério no que faz, como pouquissimos mecânicos na Ilha.<br>Recomendo!</p><footer><b>Edinny Santos</b><span>3 anos atrás</span></footer></article>
+      <article class="rev reveal"><div class="stars">★★★★★</div><p>Oficina top. Serviço de qualidade. Recomendo.</p><footer><b>Michel Zanette Fontoura</b><span>4 anos atrás</span></footer></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO + MAPA -->
+<section class="section section-alt" id="contato">
+  <div class="wrap contact">
+    <form class="form reveal" id="form" novalidate>
+      <span class="eyebrow">06 / Contato</span>
+      <h2 class="h2">Agende uma avaliação</h2>
+      <div class="field"><input id="fNome" name="nome" placeholder=" " required autocomplete="name"><label for="fNome">Seu nome *</label></div>
+      <div class="field"><input id="fCarro" name="carro" placeholder=" " required><label for="fCarro">Carro (modelo e ano) *</label></div>
+      <div class="field"><textarea id="fMsg" name="msg" placeholder=" " rows="3" required></textarea><label for="fMsg">O que o carro está fazendo? *</label></div>
+      <button class="btn btn-red btn-block" type="submit" id="fBtn"><span class="b-txt"><i class="fb">&#xf232;</i> Enviar pelo WhatsApp</span><span class="b-ok"><i class="fs">&#xf00c;</i></span></button>
+    </form>
+    <div class="contact-side reveal">
+      <div class="map">
+        <iframe title="Mapa da Auto Mecânica Jairo Car" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Auto+Mec%C3%A2nica+Jairo+Car,+S%C3%A3o+Lu%C3%ADs&ll=-2.4987421,-44.218069&z=16&output=embed"></iframe>
+        <a class="map-route" href="https://www.google.com/maps/dir/?api=1&destination=-2.4987421,-44.218069" target="_blank" rel="noopener"><i class="fs">&#xf4d7;</i> Abrir rota</a>
+      </div>
+      <ul class="c-blocks">
+        <li><a href="https://wa.me/5598982116978" target="_blank" rel="noopener"><i class="fb ic-wa">&#xf232;</i><span><small>WhatsApp</small>(98) 98211-6978</span></a></li>
+        <li><a href="tel:+5598982116978"><i class="fs ic-tel">&#xf095;</i><span><small>Telefone</small>(98) 98211-6978</span></a></li>
+        <li><a href="https://www.google.com/maps/dir/?api=1&destination=-2.4987421,-44.218069" target="_blank" rel="noopener"><i class="fs ic-loc">&#xf3c5;</i><span><small>Endereço</small>Av. Progresso, Divinéia, São Luís - MA, 65066-510</span></a></li>
+      </ul>
+      <ul class="hours" id="hoursList">
+        <li data-day="1"><span>Segunda</span><span>08h às 18h</span></li>
+        <li data-day="2"><span>Terça</span><span>08h às 18h</span></li>
+        <li data-day="3"><span>Quarta</span><span>08h às 18h</span></li>
+        <li data-day="4"><span>Quinta</span><span>08h às 18h</span></li>
+        <li data-day="5"><span>Sexta</span><span>08h às 18h</span></li>
+        <li data-day="6"><span>Sábado</span><span>Fechado</span></li>
+        <li data-day="0"><span>Domingo</span><span>Fechado</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL COM FUNDO ANIMADO -->
+<section class="cta">
+  <div class="cta-bg" aria-hidden="true"></div>
+  <div class="wrap cta-in reveal">
+    <h2 class="cta-title">Carro fazendo barulho?<br><span>Chama o Jairo.</span></h2>
+    <a class="btn btn-white magnetic" href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Meu%20carro%20est%C3%A1%20com%20um%20problema%20e%20quero%20agendar." target="_blank" rel="noopener"><i class="fb">&#xf232;</i> Falar no WhatsApp</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-in">
+    <a href="#inicio" class="logo logo-light" aria-label="Voltar ao início"><span class="logo-mark"><i class="fs">&#xf013;</i><b>JC</b></span><span class="logo-txt"><small>AUTO MECÂNICA</small><b>JAIRO CAR</b></span></a>
+    <p>Av. Progresso, Divinéia, São Luís - MA · Seg a Sex, 08h às 18h</p>
+    <a href="#inicio" class="to-top" aria-label="Voltar ao topo"><i class="fs">&#xf062;</i></a>
+  </div>
+  <div class="wrap footer-bar"><span>© <span id="year">2026</span> Auto Mecânica Jairo Car</span><span>Mecânica automotiva em São Luís - MA</span></div>
+</footer>
+
+<a class="wa-float magnetic" href="https://wa.me/5598982116978?text=Ol%C3%A1!%20Vim%20pelo%20site." target="_blank" rel="noopener" aria-label="Chamar no WhatsApp"><i class="fb">&#xf232;</i></a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
